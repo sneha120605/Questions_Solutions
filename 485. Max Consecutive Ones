@@ -1,0 +1,15 @@
+class Solution {
+    public int findMaxConsecutiveOnes(int[] nums) {
+        int temp=0;
+        int prem=0;
+      for(int i=0;i<=nums.length-1;i++){
+            while(i<nums.length && nums[i]==1){
+                temp++;
+                i++;
+            }
+            if(temp>prem) prem=temp;
+            temp=0;
+          }
+    return prem;
+    }
+}
