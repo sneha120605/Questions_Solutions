@@ -1,0 +1,27 @@
+class Solution {
+    public int findKthPositive(int[] arr, int k) {
+        int []ans=new int[k];
+     int ele=1;
+     int i=0;
+     int finals=0;
+     while(finals<k && i<arr.length){
+            if(arr[i]!=ele) {
+                ans[finals]=ele;
+                finals++;
+                ele++;
+              // i++;
+                }else{
+                    i++;
+                    ele++;
+                }
+        
+     }
+     //if(ans[k-1]==0){
+        while(finals<k){
+            ans[finals++]=ele;
+            ele++;
+        }
+    // }
+     return ans[k-1];
+    }
+}
